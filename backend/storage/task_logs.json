@@ -1,0 +1,23 @@
+[
+    {
+        "log_id": 101,
+        "task_id": 1,
+        "action": "Tugas baru dibuat dengan status: Belum Dimulai",
+        "timestamp": "2025-10-10 10:00:00",
+        "user": "Project Manager"
+    },
+    {
+        "log_id": 102,
+        "task_id": 1,
+        "action": "Status diubah dari 'Belum Dimulai' menjadi 'Sedang Dikerjakan'",
+        "timestamp": "2025-10-14 09:00:00",
+        "user": "Project Manager"
+    },
+    {
+        "log_id": 103,
+        "task_id": 2,
+        "action": "Tugas diselesaikan. Status diubah menjadi 'Selesai'",
+        "timestamp": "2025-10-05 16:30:00",
+        "user": "Project Manager"
+    }
+]

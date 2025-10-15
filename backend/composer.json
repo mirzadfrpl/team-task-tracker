@@ -1,0 +1,14 @@
+{
+    "name": "hero-busana/task-tracker-backend",
+    "description": "Backend for Team Task Tracker using Native PHP.",
+    "autoload": {
+        "psr-4": {
+            "App\\": "controllers/",
+            "Model\\": "models/",
+            "Util\\": "utils/"
+        }
+    },
+    "require": {
+        "firebase/php-jwt": "^6.8" 
+    }
+}
